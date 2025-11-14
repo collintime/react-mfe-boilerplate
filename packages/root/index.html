@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Single-SPA Root</title>
+  <!-- SystemJS loader for SystemJS format microfrontends -->
+  <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.3/dist/system.min.js"></script>
+  <style>
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif;
+    }
+
+    .mfe-container {
+      position: relative;
+      border: 3px solid #dc2626;
+      width: 100vw;
+      height: 100vh;
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    .mfe-label {
+      position: absolute;
+      top: 0;
+      left: 0;
+      background: #dc2626;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 0 0 4px 0;
+      font-size: 12px;
+      font-weight: 600;
+      z-index: 10;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .mfe-content {
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Container for the React MFE Boilerplate microfrontend -->
+  <div class="mfe-container">
+    <div class="mfe-label">MFE: @react-mfe-boilerplate (port 3000)</div>
+    <div class="mfe-content" id="single-spa-application:@react-mfe-boilerplate"></div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
